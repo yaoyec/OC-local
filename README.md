@@ -100,7 +100,7 @@ Next.js 16 · TypeScript · Tailwind CSS v4 · Tiptap · Dexie.js (IndexedDB) ·
 1. Fork 后克隆，装依赖（Node.js 20.9+）：
 
    ```bash
-   git clone git@github.com:<你的用户名>/OC-Studio.git
+   git clone git@github.com:<你的用户名>/OC-locallocal.git
    cd OC-Studio
    npm install
    ```
